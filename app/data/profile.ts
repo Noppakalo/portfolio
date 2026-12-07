@@ -41,6 +41,7 @@ export const profile = {
   name: 'นพเก้า วุฒิไพศาลกุล',
   nickname: 'Oatz',
   role: 'Frontend Developer',
+  url: 'https://portfolio.u5711011802038.workers.dev',
   photo: '/profile.webp',
   summary:
     'Frontend Developer ที่มีประสบการณ์ด้าน Graphic Design และ Development กว่า 7 ปี เลยเข้าใจทั้งงานดีไซน์และงานโค้ด ถนัดเปลี่ยน UX/UI ให้เป็นเว็บไซต์ที่ใช้งานได้จริง ทั้งเขียนเองด้วย Vue / Nuxt และทำบน WordPress'

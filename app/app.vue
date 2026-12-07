@@ -18,11 +18,29 @@
 <script setup lang="ts">
 import { profile } from '~/data/profile'
 
+const title = `${profile.name} — ${profile.role}`
+const photoUrl = profile.url + profile.photo
+
+useHead({
+  link: [{ rel: 'canonical', href: `${profile.url}/` }]
+})
+
 useSeoMeta({
-  title: `${profile.name} — ${profile.role}`,
+  title,
   description: profile.summary,
-  ogTitle: `${profile.name} — ${profile.role}`,
+  author: profile.name,
+  ogType: 'website',
+  ogUrl: `${profile.url}/`,
+  ogSiteName: profile.nickname,
+  ogLocale: 'th_TH',
+  ogTitle: title,
   ogDescription: profile.summary,
-  ogImage: profile.photo
+  ogImage: photoUrl,
+  ogImageWidth: 750,
+  ogImageHeight: 1000,
+  ogImageAlt: profile.name,
+  // Portrait photo: the small square card crops it better than summary_large_image
+  twitterCard: 'summary',
+  twitterImage: photoUrl
 })
 </script>
