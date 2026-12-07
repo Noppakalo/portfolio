@@ -14,7 +14,7 @@
     <template #top>
       <div
         aria-hidden="true"
-        class="pointer-events-none absolute inset-0 -z-10 mask-[linear-gradient(to_bottom,black_30%,transparent)] bg-[url(/hero-code.webp)] bg-cover bg-center opacity-8 blur-[2px] dark:opacity-20"
+        class="pointer-events-none absolute inset-0 -z-10 mask-[linear-gradient(to_bottom,black,transparent_60%)] bg-[url(/hero-code.webp)] bg-cover bg-center opacity-5 blur-[2px] sm:mask-[linear-gradient(to_bottom,black_30%,transparent)] sm:opacity-8 dark:opacity-12 sm:dark:opacity-20"
       />
     </template>
 
