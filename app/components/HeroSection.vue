@@ -11,6 +11,13 @@
       footer: 'mt-8'
     }"
   >
+    <template #top>
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 -z-10 mask-[linear-gradient(to_bottom,black_30%,transparent)] bg-[url(/hero-code.webp)] bg-cover bg-center opacity-8 blur-[2px] dark:opacity-20"
+      />
+    </template>
+
     <template #headline>
       <UBadge :label="profile.role" variant="subtle" size="lg" />
     </template>

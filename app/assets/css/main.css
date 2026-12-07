@@ -7,6 +7,5 @@
 
 html {
   scroll-behavior: smooth;
-  /* keep anchored sections clear of the sticky header */
   scroll-padding-top: var(--ui-header-height);
 }
